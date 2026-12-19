@@ -44,13 +44,13 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.35.0",
-    "@tailwindcss/postcss": "^4.1.13",
-    "@tailwindcss/vite": "^4.1.13",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/file-saver": "^2.0.7",
     "@types/node": "^22.13.14",
     "@types/react": "^19.1.12",
     "@types/react-dom": "^19.1.9",
-    "@vitejs/plugin-react": "^4.3.4",
+    "@vitejs/plugin-react": "^6.3.1",
     "eslint": "^9.35.0",
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.20",
@@ -58,10 +58,10 @@
     "globals": "^16.4.0",
     "peggy": "^4.2.0",
     "postcss": "^8.4.49",
-    "tailwindcss": "^4.1.13",
+    "tailwindcss": "^4.3.5",
     "typescript": "~5.9.2",
     "typescript-eslint": "^8.43.0",
-    "vite": "^7.1.11",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   }
 }
