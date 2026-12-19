@@ -57,7 +57,7 @@
     "file-saver": "^2.0.5",
     "globals": "^16.4.0",
     "peggy": "^4.2.0",
-    "postcss": "^8.4.49",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.1.13",
     "typescript": "~5.9.2",
     "typescript-eslint": "^8.43.0",
