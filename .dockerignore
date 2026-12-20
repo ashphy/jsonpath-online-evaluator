@@ -1,1 +1,12 @@
-node_modules
+**/node_modules
+dist
+infra
+.git
+.github
+.devcontainer
+.vscode
+.idea
+Dockerfile
+.dockerignore
+*.md
+npm-debug.log
